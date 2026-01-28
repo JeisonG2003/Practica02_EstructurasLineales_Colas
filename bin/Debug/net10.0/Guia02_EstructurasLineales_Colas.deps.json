@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Guia02_EstructurasLineales_Colas/1.0.0": {
+        "runtime": {
+          "Guia02_EstructurasLineales_Colas.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Guia02_EstructurasLineales_Colas/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

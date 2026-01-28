@@ -1,0 +1,14 @@
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\bin\Debug\net10.0\Guia02_EstructurasLineales_Colas.exe
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\bin\Debug\net10.0\Guia02_EstructurasLineales_Colas.deps.json
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\bin\Debug\net10.0\Guia02_EstructurasLineales_Colas.runtimeconfig.json
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\bin\Debug\net10.0\Guia02_EstructurasLineales_Colas.dll
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\bin\Debug\net10.0\Guia02_EstructurasLineales_Colas.pdb
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.AssemblyInfoInputs.cache
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.AssemblyInfo.cs
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.dll
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\refint\Guia02_EstructurasLineales_Colas.dll
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.pdb
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\Guia02_EstructurasLineales_Colas.genruntimeconfig.cache
+C:\Users\LENOVO\Documents\Visual_Studio_Code\Guia02_EstructurasLineales_Colas\obj\Debug\net10.0\ref\Guia02_EstructurasLineales_Colas.dll
